@@ -5,8 +5,8 @@ plugins {
     id("build-logic.spotless")
 }
 
-val wrapper: Wrapper by tasks.named<Wrapper>("wrapper") {
-    gradleVersion = "9.9.0"
+tasks.named<Wrapper>("wrapper") {
+    gradleVersion = "9.9.3"
     distributionType = Wrapper.DistributionType.ALL
     val sha256 =
         URI

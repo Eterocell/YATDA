@@ -16,4 +16,4 @@ fun Project.sensitiveProperty(name: String): String =
 fun Project.findSensitiveProperty(name: String): String? =
     localProperties.getProperty(name) ?: System.getenv(name)
 
-inline infix fun <reified T> Project.property(name: String): T = properties[name] as T
+inline infix fun <reified T> Project.property(name: String): T = providers.gradleProperty(name) as T
